@@ -134,7 +134,7 @@ python3 scripts/rsl_rl/disturbance_rejection_eval.py --task=Isaac-Limx-PF-Blind-
 
 ### Isaac Lab中的仿真 / Simulation in Isaac Lab
 - **点足盲目平地+速度测试+抗干扰测试+混合地形 / Pointfoot blind flat ground + speed test + anti-interference test + mixed terrain**: 
-limxtron1-win\result.mp4
+[limxtron1-win\result.mp4](https://youtu.be/bh8gCyY9KLM)
 
 
 
